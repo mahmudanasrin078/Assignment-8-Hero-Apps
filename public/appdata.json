@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1581091012184-5c2af1c0d28b",
+    "title": "FitTrack Pro",
+    "companyName": "HealthSync Ltd",
+    "id": 1,
+    "description": "A fitness tracking app that monitors your workouts, heart rate, and calories in real-time.",
+    "size": 68,
+    "reviews": 15420,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 820 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 10860 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1611605698323-b1e99cfd34e8",
+    "title": "TravelMate",
+    "companyName": "Explorer Inc.",
+    "id": 2,
+    "description": "Your smart travel planner with real-time flight updates, itinerary builder, and local guides.",
+    "size": 92,
+    "reviews": 9890,
+    "ratingAvg": 4.3,
+    "downloads": 860000,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 630 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 4240 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "TaskFlow",
+    "companyName": "Productive Labs",
+    "id": 3,
+    "description": "An intuitive task management app that helps teams collaborate efficiently.",
+    "size": 55,
+    "reviews": 20310,
+    "ratingAvg": 4.8,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 13910 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "title": "EduVerse",
+    "companyName": "NextGen Learning",
+    "id": 4,
+    "description": "Interactive learning app with video lessons, quizzes, and live tutoring sessions.",
+    "size": 130,
+    "reviews": 18000,
+    "ratingAvg": 4.5,
+    "downloads": 1450000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
+    "title": "Snapify",
+    "companyName": "PixelEdge Studio",
+    "id": 5,
+    "description": "Photo editing app with AI filters and instant background removal tools.",
+    "size": 78,
+    "reviews": 25400,
+    "ratingAvg": 4.7,
+    "downloads": 2600000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 14700 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1556742400-b5b7c5121d1a",
+    "title": "FoodieHub",
+    "companyName": "TasteTech",
+    "id": 6,
+    "description": "Discover restaurants, order food, and track deliveries in one seamless experience.",
+    "size": 105,
+    "reviews": 39200,
+    "ratingAvg": 4.4,
+    "downloads": 3900000,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 5100 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 19800 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1612831819773-2c58a69e3d55",
+    "title": "MeloTune",
+    "companyName": "SoundCraft Labs",
+    "id": 7,
+    "description": "Stream unlimited music, create playlists, and enjoy high-quality audio.",
+    "size": 84,
+    "reviews": 58900,
+    "ratingAvg": 4.9,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 9100 },
+      { "name": "5 star", "count": 47000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1573164713347-df1e83f2f9b8",
+    "title": "JobConnect",
+    "companyName": "HireSmart Solutions",
+    "id": 8,
+    "description": "Find your dream job and connect with employers worldwide with smart job matching.",
+    "size": 60,
+    "reviews": 14500,
+    "ratingAvg": 4.2,
+    "downloads": 980000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 4800 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "CalmSpace",
+    "companyName": "MindEase Co.",
+    "id": 9,
+    "description": "Meditation and relaxation app with soothing sounds and guided sessions.",
+    "size": 52,
+    "reviews": 22000,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 15400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+    "title": "CryptoVault",
+    "companyName": "SecureChain Labs",
+    "id": 10,
+    "description": "Manage, trade, and track your cryptocurrencies with bank-grade security.",
+    "size": 98,
+    "reviews": 41000,
+    "ratingAvg": 4.5,
+    "downloads": 5200000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 5200 },
+      { "name": "4 star", "count": 11000 },
+      { "name": "5 star", "count": 20800 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1585079541908-1d20b68d9b59",
+    "title": "ShopEase",
+    "companyName": "GlobalCart",
+    "id": 11,
+    "description": "Shop top brands with deals, cashback, and fast delivery.",
+    "size": 120,
+    "reviews": 88000,
+    "ratingAvg": 4.6,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 2400 },
+      { "name": "2 star", "count": 4100 },
+      { "name": "3 star", "count": 9000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 52500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9",
+    "title": "Newsly",
+    "companyName": "DailyDigest Media",
+    "id": 12,
+    "description": "Stay updated with personalized news feeds and breaking alerts.",
+    "size": 64,
+    "reviews": 17500,
+    "ratingAvg": 4.1,
+    "downloads": 1300000,
+    "ratings": [
+      { "name": "1 star", "count": 1400 },
+      { "name": "2 star", "count": 1700 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 5900 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1603791452906-b9d69927c4ec",
+    "title": "FitMeal",
+    "companyName": "Wellness Co.",
+    "id": 13,
+    "description": "Generate meal plans based on your diet goals and calorie preferences.",
+    "size": 80,
+    "reviews": 8900,
+    "ratingAvg": 4.4,
+    "downloads": 770000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1556761175-129418cb2dfe",
+    "title": "WorkHub",
+    "companyName": "RemoteTech",
+    "id": 14,
+    "description": "All-in-one team collaboration tool with video, chat, and project tracking.",
+    "size": 115,
+    "reviews": 33500,
+    "ratingAvg": 4.7,
+    "downloads": 3400000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3100 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 20300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4",
+    "title": "LangMaster",
+    "companyName": "EduBridge",
+    "id": 15,
+    "description": "Learn new languages easily with AI-powered lessons and pronunciation feedback.",
+    "size": 95,
+    "reviews": 27800,
+    "ratingAvg": 4.8,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 17600 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92",
+    "title": "EcoMeter",
+    "companyName": "GreenTech Systems",
+    "id": 16,
+    "description": "Track your carbon footprint and get eco-friendly lifestyle tips.",
+    "size": 72,
+    "reviews": 9100,
+    "ratingAvg": 4.2,
+    "downloads": 630000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 3300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1580910051074-7f38e35f7c2e",
+    "title": "NoteCraft",
+    "companyName": "SmartApps Ltd",
+    "id": 17,
+    "description": "Take, organize, and sync your notes effortlessly across devices.",
+    "size": 58,
+    "reviews": 14700,
+    "ratingAvg": 4.5,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 7200 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1580894908361-9671950330b0",
+    "title": "GameVerse",
+    "companyName": "PlayWorld Studios",
+    "id": 18,
+    "description": "Discover trending games, track leaderboards, and connect with gamers worldwide.",
+    "size": 160,
+    "reviews": 75000,
+    "ratingAvg": 4.6,
+    "downloads": 8800000,
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 4200 },
+      { "name": "3 star", "count": 9800 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 38000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1607746882042-944635dfe10e",
+    "title": "PetPal",
+    "companyName": "CarePaws",
+    "id": 19,
+    "description": "Manage pet health, vet appointments, and reminders all in one app.",
+    "size": 67,
+    "reviews": 10300,
+    "ratingAvg": 4.3,
+    "downloads": 940000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 3800 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1578496781985-8193c24e5f8e",
+    "title": "BudgetBuddy",
+    "companyName": "FinMate",
+    "id": 20,
+    "description": "Track expenses, create budgets, and manage your finances with ease.",
+    "size": 83,
+    "reviews": 18900,
+    "ratingAvg": 4.6,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 8900 }
+    ]
+  }
+]
