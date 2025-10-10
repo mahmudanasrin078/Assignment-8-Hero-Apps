@@ -4,18 +4,20 @@ import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import MainLayouts from "../Layouts/MainLayouts";
 import ErrorPage from "../Pages/ErrorPage";
+import AppDetails from "../Pages/AppDetails";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayouts />,
-    errorElement:<ErrorPage/>,
+    errorElement: <ErrorPage />,
+    hydrateFallbackElement: <p>Loading.....</p>,
 
     children: [
       {
         path: "/",
         element: <Home></Home>,
-        loader:()=>fetch('../appdata.json')
+        loader: () => fetch("../appdata.json"),
       },
       {
         path: "/apps",
@@ -25,10 +27,14 @@ export const router = createBrowserRouter([
         path: "/installation",
         element: <Installation />,
       },
+      {
+        path: "/app/:id",
+        element: <AppDetails />,
+      },
     ],
   },
-//   {
-//     path:'*',
-//     element:<ErrorPage/>
-//   }
+  {
+    path: "*",
+    element: <ErrorPage />,
+  },
 ]);

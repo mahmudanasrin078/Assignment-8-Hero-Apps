@@ -1,362 +1,363 @@
 [
   {
-    "image": "https://images.unsplash.com/photo-1581091012184-5c2af1c0d28b",
-    "title": "FitTrack Pro",
-    "companyName": "HealthSync Ltd",
-    "id": 1,
-    "description": "A fitness tracking app that monitors your workouts, heart rate, and calories in real-time.",
-    "size": 68,
-    "reviews": 15420,
-    "ratingAvg": 4.6,
-    "downloads": 1200000,
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "Acoustic Streamer",
+    "companyName": "MelodyWave Innovations",
+    "id": 601,
+    "description": "Dive into an endless ocean of sound with Acoustic Streamer Premium! Discover millions of tracks from every genre imaginable, curate personalized playlists, and explore **exclusive podcasts and audiobooks**. Our advanced AI suggests new music tailored precisely to your listening history and current taste, ensuring you always find your next favorite song or artist. Enjoy crystal-clear, **high-fidelity audio quality**, unlimited skips, complete ad-free listening, and seamless **offline playback** across all your devices, making your musical journey truly immersive, convenient, and unforgettable.",
+    "size": 135,
+    "reviews": 5.5,
+    "ratingAvg": 5.0,
+    "downloads": 6.5,
     "ratings": [
-      { "name": "1 star", "count": 340 },
-      { "name": "2 star", "count": 820 },
-      { "name": "3 star", "count": 1900 },
-      { "name": "4 star", "count": 4500 },
-      { "name": "5 star", "count": 10860 }
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 35000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 166890 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1611605698323-b1e99cfd34e8",
-    "title": "TravelMate",
-    "companyName": "Explorer Inc.",
-    "id": 2,
-    "description": "Your smart travel planner with real-time flight updates, itinerary builder, and local guides.",
-    "size": 92,
-    "reviews": 9890,
-    "ratingAvg": 4.3,
-    "downloads": 860000,
-    "ratings": [
-      { "name": "1 star", "count": 420 },
-      { "name": "2 star", "count": 630 },
-      { "name": "3 star", "count": 1600 },
-      { "name": "4 star", "count": 3000 },
-      { "name": "5 star", "count": 4240 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-    "title": "TaskFlow",
-    "companyName": "Productive Labs",
-    "id": 3,
-    "description": "An intuitive task management app that helps teams collaborate efficiently.",
-    "size": 55,
-    "reviews": 20310,
-    "ratingAvg": 4.8,
-    "downloads": 2100000,
-    "ratings": [
-      { "name": "1 star", "count": 200 },
-      { "name": "2 star", "count": 400 },
-      { "name": "3 star", "count": 800 },
-      { "name": "4 star", "count": 5000 },
-      { "name": "5 star", "count": 13910 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
-    "title": "EduVerse",
-    "companyName": "NextGen Learning",
-    "id": 4,
-    "description": "Interactive learning app with video lessons, quizzes, and live tutoring sessions.",
-    "size": 130,
-    "reviews": 18000,
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "Connect Messenger Plus",
+    "companyName": "Global Linkage Solutions",
+    "id": 602,
+    "description": "Stay effortlessly connected with Connect Messenger Plus, the world's leading private messaging and calling application, trusted by billions worldwide. Enjoy **end-to-end encrypted** text conversations, high-quality group video calls, and instant media and file sharing with friends, family, and colleagues, no matter their geographical location. Our intuitive, user-friendly interface ensures a smooth and accessible user experience across all mobile and desktop platforms, while our **robust security features** guarantee that your most sensitive communications remain personal, private, and fully protected from third parties.",
+    "size": 62,
+    "reviews": 11000000,
     "ratingAvg": 4.5,
-    "downloads": 1450000,
+    "downloads": 5.8,
     "ratings": [
-      { "name": "1 star", "count": 600 },
-      { "name": "2 star", "count": 900 },
-      { "name": "3 star", "count": 2000 },
-      { "name": "4 star", "count": 5200 },
-      { "name": "5 star", "count": 9300 }
+      { "name": "1 star", "count": 3500 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 35000 },
+      { "name": "5 star", "count": 51000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
-    "title": "Snapify",
-    "companyName": "PixelEdge Studio",
-    "id": 5,
-    "description": "Photo editing app with AI filters and instant background removal tools.",
-    "size": 78,
-    "reviews": 25400,
-    "ratingAvg": 4.7,
-    "downloads": 2600000,
-    "ratings": [
-      { "name": "1 star", "count": 800 },
-      { "name": "2 star", "count": 1200 },
-      { "name": "3 star", "count": 2700 },
-      { "name": "4 star", "count": 6000 },
-      { "name": "5 star", "count": 14700 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1556742400-b5b7c5121d1a",
-    "title": "FoodieHub",
-    "companyName": "TasteTech",
-    "id": 6,
-    "description": "Discover restaurants, order food, and track deliveries in one seamless experience.",
-    "size": 105,
-    "reviews": 39200,
-    "ratingAvg": 4.4,
-    "downloads": 3900000,
-    "ratings": [
-      { "name": "1 star", "count": 1800 },
-      { "name": "2 star", "count": 2500 },
-      { "name": "3 star", "count": 5100 },
-      { "name": "4 star", "count": 10000 },
-      { "name": "5 star", "count": 19800 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1612831819773-2c58a69e3d55",
-    "title": "MeloTune",
-    "companyName": "SoundCraft Labs",
-    "id": 7,
-    "description": "Stream unlimited music, create playlists, and enjoy high-quality audio.",
-    "size": 84,
-    "reviews": 58900,
-    "ratingAvg": 4.9,
-    "downloads": 8000000,
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "Video Stream World",
+    "companyName": "Global Content Network",
+    "id": 603,
+    "description": "Explore an endless universe of video content with Video Stream World! Watch everything from viral clips and music videos to documentary films and live streams. **Personalized recommendations** ensure you always find content relevant to your interests, powered by cutting-edge AI. Enjoy **high-definition 4K playback**, customizable subtitles, and the ability to download videos for offline viewing. Join a global community, subscribe to your favorite creators, and engage in real-time chat during live events, making entertainment interactive and truly global.",
+    "size": 160,
+    "reviews": 8500000,
+    "ratingAvg": 4.3,
+    "downloads": 8,
     "ratings": [
       { "name": "1 star", "count": 500 },
-      { "name": "2 star", "count": 700 },
-      { "name": "3 star", "count": 1600 },
-      { "name": "4 star", "count": 9100 },
-      { "name": "5 star", "count": 47000 }
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 45000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1573164713347-df1e83f2f9b8",
-    "title": "JobConnect",
-    "companyName": "HireSmart Solutions",
-    "id": 8,
-    "description": "Find your dream job and connect with employers worldwide with smart job matching.",
-    "size": 60,
-    "reviews": 14500,
-    "ratingAvg": 4.2,
-    "downloads": 980000,
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "SmartMail Inbox Pro",
+    "companyName": "Communication Dynamics",
+    "id": 604,
+    "description": "Manage your communication effortlessly with SmartMail Inbox Pro. This powerful email application features **AI-driven spam filtering**, smart categorization of incoming messages, and instant push notifications. Organize your inbox with customizable labels and powerful search functions. **Schedule emails** to be sent later, utilize built-in translation tools for international correspondence, and access advanced security features like two-factor authentication to protect your sensitive data. It’s the essential tool for professional and personal correspondence, ensuring efficiency and security.",
+    "size": 75,
+    "reviews": 3200000,
+    "ratingAvg": 4.6,
+    "downloads": 4,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3500 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 123900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "InstaLife Photo Share",
+    "companyName": "Creative Visual Group",
+    "id": 605,
+    "description": "Share your world instantly with InstaLife Photo Share. Connect with friends and family through stunning photos, engaging short videos (Reels), and daily disappearing Stories. Discover new trends, follow your favorite creators, and explore diverse communities through hashtags. The app offers a wide range of **creative filters and editing tools**, private messaging features, and **live broadcasting capabilities**. Build your personal brand, document your life’s journey, and be inspired by millions of vibrant visual creators worldwide.",
+    "size": 150,
+    "reviews": 15000000,
+    "ratingAvg": 5.0,
+    "downloads": 6.1,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 45000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 455200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "Pixel Master Editor",
+    "companyName": "Creative Canvas Labs",
+    "id": 606,
+    "description": "Unleash your inner artist with Pixel Master Editor! Transform ordinary photos into stunning masterpieces using a comprehensive suite of **professional-grade editing tools**. Crop, rotate, adjust colors, apply artistic filters, and enhance details with **precision and non-destructive editing**. Whether you're a seasoned photographer or a casual snapper, our app provides everything you need to bring your visual ideas to life, directly from your mobile device. **Support for RAW files** and advanced layer manipulation is included for maximum flexibility.",
+    "size": 100,
+    "reviews": 150750,
+    "ratingAvg": 4.8,
+    "downloads": 1.2,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 32000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/v4tm602C/demo-app-2.webp",
+    "title": "Smart Search Engine",
+    "companyName": "Information Access Inc.",
+    "id": 607,
+    "description": "Access the world’s information instantly with Smart Search Engine. Our powerful algorithm provides **lightning-fast results** across the web, images, videos, and news sources. Use **voice search** for hands-free queries, translate foreign websites instantly, and utilize the 'Discover' feed for personalized content. Features include privacy controls to manage your search history, and **visual search (Google Lens-like)** capabilities allowing you to search based on real-world images. It is the quickest and most comprehensive tool for finding what you need online.",
+    "size": 40,
+    "reviews": 1020000,
+    "ratingAvg": 4.7,
+    "downloads": 5.1,
     "ratings": [
       { "name": "1 star", "count": 1200 },
-      { "name": "2 star", "count": 1500 },
-      { "name": "3 star", "count": 3000 },
-      { "name": "4 star", "count": 4000 },
-      { "name": "5 star", "count": 4800 }
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 35000 },
+      { "name": "5 star", "count": 74100 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
-    "title": "CalmSpace",
-    "companyName": "MindEase Co.",
-    "id": 9,
-    "description": "Meditation and relaxation app with soothing sounds and guided sessions.",
-    "size": 52,
-    "reviews": 22000,
-    "ratingAvg": 4.8,
-    "downloads": 2500000,
+    "image": "https://i.ibb.co.com/R4jVK5kP/demo-app-3.webp",
+    "title": "Global Connect Social",
+    "companyName": "Community Bridge Corp.",
+    "id": 608,
+    "description": "Stay connected with billions of people worldwide with Global Connect Social. Share life updates, photos, and videos with your network, and join interest-based groups to connect with like-minded individuals. The app features a personalized news feed, private messaging (Messenger), **live video streaming**, and local marketplace features. Organize events, raise funds for causes you care about, and explore new communities—all within a single, integrated platform designed to keep you socially engaged and informed.",
+    "size": 200,
+    "reviews": 25000000,
+    "ratingAvg": 4.0,
+    "downloads": 7.8,
     "ratings": [
-      { "name": "1 star", "count": 300 },
-      { "name": "2 star", "count": 700 },
-      { "name": "3 star", "count": 1600 },
-      { "name": "4 star", "count": 4000 },
-      { "name": "5 star", "count": 15400 }
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 97000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
-    "title": "CryptoVault",
-    "companyName": "SecureChain Labs",
-    "id": 10,
-    "description": "Manage, trade, and track your cryptocurrencies with bank-grade security.",
-    "size": 98,
-    "reviews": 41000,
+    "image": "https://i.ibb.co.com/3mKwgNQW/demo-app-4.webp",
+    "title": "Media Play Hub Pro",
+    "companyName": "Digital Playback Solutions",
+    "id": 609,
+    "description": "Enjoy seamless playback of all your video and audio files with Media Play Hub Pro. Supporting virtually **every known file format** (MP4, MKV, MP3, FLAC, etc.) without requiring external codecs. Features include **gesture controls** for brightness and volume, subtitle support with automatic downloading, and **network streaming** from private servers (SMB/FTP). The integrated equalizer and video tuner allow for maximum customization of your viewing and listening experience, making it the ultimate local media player.",
+    "size": 55,
+    "reviews": 600000,
+    "ratingAvg": 4.8,
+    "downloads": 9,
+    "ratings": [
+      { "name": "1 star", "count": 2500 },
+      { "name": "2 star", "count": 4000 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 161500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/6Jw7ycXc/demo-app-5.webp",
+    "title": "Movie Flix Streamer",
+    "companyName": "Entertainment Nexus",
+    "id": 610,
+    "description": "Dive into a vast library of movies, series, and exclusive originals with Movie Flix Streamer. Enjoy content in **stunning 4K HDR quality** with support for surround sound systems. The app features personalized profiles for family members, an **AI-driven recommendation engine**, and the ability to download content for offline viewing on the go. Parental controls ensure a safe viewing environment for children, and the simple, intuitive interface makes finding your next binge-worthy show effortless and enjoyable.",
+    "size": 110,
+    "reviews": 4000000,
     "ratingAvg": 4.5,
-    "downloads": 5200000,
+    "downloads": 5,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 720000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XfhQNr0X/demo-app-6.webp",
+    "title": "Lingua Bridge Translator",
+    "companyName": "Global Comm Dynamics",
+    "id": 611,
+    "description": "Break down language barriers with Lingua Bridge Translator. Instantly translate text, **voice conversations in real-time**, and even text captured via your camera (Image Translation) in over 100 languages. Perfect for travelers, students, or international business, our app provides accurate and natural-sounding translations. Use the **Phrasebook feature** to save commonly used phrases and access full translation functionality even when **offline**. Speak confidently in any language and connect with people from all cultures with unparalleled ease and precision.",
+    "size": 45,
+    "reviews": 170000,
+    "ratingAvg": 4.9,
+    "downloads": 6.4,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 33700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "NetGuard VPN Pro",
+    "companyName": "Digital Fortress Corp.",
+    "id": 612,
+    "description": "Browse the internet with ultimate privacy and security using NetGuard VPN Pro. **Encrypt your connection** using military-grade AES-256 protocol, mask your IP address, and access geo-restricted content from anywhere in the world with **over 1,000 servers in 60 countries**. Our high-speed servers ensure a smooth and seamless online experience, protecting your data from prying eyes and maintaining your digital anonymity. Features include an automatic **Kill Switch** and a guaranteed **no-logs policy** for maximum security.",
+    "size": 55,
+    "reviews": 80000,
+    "ratingAvg": 4.7,
+    "downloads": 9,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 750000 },
+      { "name": "5 star", "count": 1200000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/v4tm602C/demo-app-2.webp",
+    "title": "Omni Cart Shopping",
+    "companyName": "E-Commerce Giants",
+    "id": 613,
+    "description": "Experience unparalleled online shopping with Omni Cart Shopping. Browse millions of products from leading brands, **compare prices instantly**, read authentic, detailed reviews, and enjoy fast, secure checkout. From fashion to electronics, home goods to groceries, find everything you need with **exclusive deals and discounts**. Our personalized recommendations and easy order tracking ensure a tailored and hassle-free shopping journey every time. Utilize the **barcode scanner** for in-store price comparisons.",
+    "size": 115,
+    "reviews": 3800000,
+    "ratingAvg": 4.5,
+    "downloads": 6,
     "ratings": [
       { "name": "1 star", "count": 1500 },
       { "name": "2 star", "count": 2500 },
-      { "name": "3 star", "count": 5200 },
-      { "name": "4 star", "count": 11000 },
-      { "name": "5 star", "count": 20800 }
+      { "name": "3 star", "count": 7000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 99000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1585079541908-1d20b68d9b59",
-    "title": "ShopEase",
-    "companyName": "GlobalCart",
-    "id": 11,
-    "description": "Shop top brands with deals, cashback, and fast delivery.",
-    "size": 120,
-    "reviews": 88000,
+    "image": "",
+    "title": "Drive Sync Cloud Vault",
+    "companyName": "Data Sync Systems",
+    "id": 614,
+    "description": "Securely store, organize, and share all your files with Drive Sync Cloud Vault. Get large amounts of **free cloud storage** and easily access your documents, photos, and videos from any device. Features include **real-time collaboration** on documents, powerful search functionality to find anything instantly, and **version history** to restore older file versions. Automatic synchronization ensures your latest changes are always backed up and available, making teamwork and personal file management effortless and reliable.",
+    "size": 85,
+    "reviews": 1800000,
     "ratingAvg": 4.6,
-    "downloads": 9000000,
-    "ratings": [
-      { "name": "1 star", "count": 2400 },
-      { "name": "2 star", "count": 4100 },
-      { "name": "3 star", "count": 9000 },
-      { "name": "4 star", "count": 20000 },
-      { "name": "5 star", "count": 52500 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9",
-    "title": "Newsly",
-    "companyName": "DailyDigest Media",
-    "id": 12,
-    "description": "Stay updated with personalized news feeds and breaking alerts.",
-    "size": 64,
-    "reviews": 17500,
-    "ratingAvg": 4.1,
-    "downloads": 1300000,
-    "ratings": [
-      { "name": "1 star", "count": 1400 },
-      { "name": "2 star", "count": 1700 },
-      { "name": "3 star", "count": 3500 },
-      { "name": "4 star", "count": 5000 },
-      { "name": "5 star", "count": 5900 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1603791452906-b9d69927c4ec",
-    "title": "FitMeal",
-    "companyName": "Wellness Co.",
-    "id": 13,
-    "description": "Generate meal plans based on your diet goals and calorie preferences.",
-    "size": 80,
-    "reviews": 8900,
-    "ratingAvg": 4.4,
-    "downloads": 770000,
-    "ratings": [
-      { "name": "1 star", "count": 500 },
-      { "name": "2 star", "count": 900 },
-      { "name": "3 star", "count": 1400 },
-      { "name": "4 star", "count": 2600 },
-      { "name": "5 star", "count": 4500 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1556761175-129418cb2dfe",
-    "title": "WorkHub",
-    "companyName": "RemoteTech",
-    "id": 14,
-    "description": "All-in-one team collaboration tool with video, chat, and project tracking.",
-    "size": 115,
-    "reviews": 33500,
-    "ratingAvg": 4.7,
-    "downloads": 3400000,
-    "ratings": [
-      { "name": "1 star", "count": 800 },
-      { "name": "2 star", "count": 1300 },
-      { "name": "3 star", "count": 3100 },
-      { "name": "4 star", "count": 8000 },
-      { "name": "5 star", "count": 20300 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4",
-    "title": "LangMaster",
-    "companyName": "EduBridge",
-    "id": 15,
-    "description": "Learn new languages easily with AI-powered lessons and pronunciation feedback.",
-    "size": 95,
-    "reviews": 27800,
-    "ratingAvg": 4.8,
-    "downloads": 2900000,
-    "ratings": [
-      { "name": "1 star", "count": 500 },
-      { "name": "2 star", "count": 700 },
-      { "name": "3 star", "count": 1800 },
-      { "name": "4 star", "count": 7200 },
-      { "name": "5 star", "count": 17600 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92",
-    "title": "EcoMeter",
-    "companyName": "GreenTech Systems",
-    "id": 16,
-    "description": "Track your carbon footprint and get eco-friendly lifestyle tips.",
-    "size": 72,
-    "reviews": 9100,
-    "ratingAvg": 4.2,
-    "downloads": 630000,
-    "ratings": [
-      { "name": "1 star", "count": 800 },
-      { "name": "2 star", "count": 900 },
-      { "name": "3 star", "count": 1500 },
-      { "name": "4 star", "count": 2600 },
-      { "name": "5 star", "count": 3300 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1580910051074-7f38e35f7c2e",
-    "title": "NoteCraft",
-    "companyName": "SmartApps Ltd",
-    "id": 17,
-    "description": "Take, organize, and sync your notes effortlessly across devices.",
-    "size": 58,
-    "reviews": 14700,
-    "ratingAvg": 4.5,
-    "downloads": 1200000,
+    "downloads": 2,
     "ratings": [
       { "name": "1 star", "count": 600 },
-      { "name": "2 star", "count": 900 },
-      { "name": "3 star", "count": 1900 },
-      { "name": "4 star", "count": 4100 },
-      { "name": "5 star", "count": 7200 }
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 61400 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1580894908361-9671950330b0",
-    "title": "GameVerse",
-    "companyName": "PlayWorld Studios",
-    "id": 18,
-    "description": "Discover trending games, track leaderboards, and connect with gamers worldwide.",
-    "size": 160,
-    "reviews": 75000,
-    "ratingAvg": 4.6,
-    "downloads": 8800000,
-    "ratings": [
-      { "name": "1 star", "count": 3000 },
-      { "name": "2 star", "count": 4200 },
-      { "name": "3 star", "count": 9800 },
-      { "name": "4 star", "count": 20000 },
-      { "name": "5 star", "count": 38000 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1607746882042-944635dfe10e",
-    "title": "PetPal",
-    "companyName": "CarePaws",
-    "id": 19,
-    "description": "Manage pet health, vet appointments, and reminders all in one app.",
-    "size": 67,
-    "reviews": 10300,
+    "image": "https://i.ibb.co.com/R4jVK5kP/demo-app-3.webp",
+    "title": "Global Video Conferencing",
+    "companyName": "Infinity Comms",
+    "id": 615,
+    "description": "Host and join seamless high-definition video and crystal-clear voice calls with Global Video Conferencing. Ideal for business meetings, virtual classrooms, or large family gatherings, our app ensures **reliable, low-latency connections** across the globe. Enjoy features like **screen sharing, recording capabilities, virtual backgrounds**, and secure, password-protected meeting rooms. Integrate with your calendar for one-tap joining and collaborate effectively with teams, no matter the distance.",
+    "size": 65,
+    "reviews": 1800000,
     "ratingAvg": 4.3,
-    "downloads": 940000,
+    "downloads": 2.5,
     "ratings": [
-      { "name": "1 star", "count": 700 },
-      { "name": "2 star", "count": 900 },
-      { "name": "3 star", "count": 1900 },
-      { "name": "4 star", "count": 3000 },
-      { "name": "5 star", "count": 3800 }
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 26200 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1578496781985-8193c24e5f8e",
-    "title": "BudgetBuddy",
-    "companyName": "FinMate",
-    "id": 20,
-    "description": "Track expenses, create budgets, and manage your finances with ease.",
-    "size": 83,
-    "reviews": 18900,
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "Fortune Manager Pro",
+    "companyName": "Financial Freedom Tools",
+    "id": 616,
+    "description": "Take control of your finances with Fortune Manager Pro. Effortlessly **track all your income and expenses**, set realistic budgets, and gain insights into your spending habits. Generate **detailed monthly and yearly reports**, categorize transactions automatically, and receive smart alerts to help you save more and spend wisely. Achieve your financial goals faster with this intuitive and powerful personal finance assistant, complete with investment tracking capabilities and debt payoff planners.",
+    "size": 35,
+    "reviews": 65432,
+    "ratingAvg": 4.9,
+    "downloads": 1.2,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 180000 },
+      { "name": "5 star", "count": 260000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/6Jw7ycXc/demo-app-5.webp",
+    "title": "Digital Fortress Corp",
+    "companyName": "Wellness Nexus",
+    "id": 617,
+    "description": "Monitor your daily activity and achieve your health goals with Daily Step Tracker. Monitor your daily steps, calories burned, and distance covered with high accuracy. **Track your sleep patterns** and set personalized workout routines with video guidance. With **progress reports** and motivational insights, Daily Step Tracker empowers you to live a healthier, more active lifestyle every single day. Integrate seamlessly with your mobile device's health sensors and major wearable fitness bands.",
+    "size": 45,
+    "reviews": 98765,
+
+    "ratingAvg": 4.9,
+    "downloads": 6,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 32000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/3mKwgNQW/demo-app-4.webp",
+    "title": "SkyCast Weather Live",
+    "companyName": "Atmospheric Insights",
+    "id": 618,
+    "description": "Stay ahead of the weather with SkyCast Weather Live. Get **hyper-local, real-time forecasts**, detailed hourly predictions, and reliable 15-day outlooks. Our **interactive radar maps**, severe weather alerts, and air quality reports keep you informed and prepared for any condition. Plan your day with confidence, knowing you have the most accurate weather information at your fingertips, including sunrise/sunset times and UV index.",
+    "size": 50,
+    "reviews": 85000,
     "ratingAvg": 4.6,
-    "downloads": 2100000,
+    "downloads": 6.5,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 230000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4JtTZGz/demo-app-1.webp",
+    "title": "MindMemo Organizer",
+    "companyName": "Clarity Software Co.",
+    "id": 619,
+    "description": "Capture your ideas instantly with MindMemo Organizer. This simple yet powerful **note-taking and knowledge management** app lets you jot down thoughts, create detailed checklists, and organize your ideas with ease. Enjoy **secure cloud synchronization** across all your devices, rich text formatting, and customizable folders for ultimate organization. Never forget an important detail again with this intuitive and reliable digital notepad, perfect for students, professionals, and daily planners.",
+    "size": 30,
+    "reviews": 35000,
+    "ratingAvg": 4.8,
+    "downloads": 1.2,
     "ratings": [
       { "name": "1 star", "count": 900 },
-      { "name": "2 star", "count": 1200 },
-      { "name": "3 star", "count": 2300 },
-      { "name": "4 star", "count": 5600 },
-      { "name": "5 star", "count": 8900 }
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 47600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XfhQNr0X/demo-app-6.webp",
+    "title": "Quantum File Manager",
+    "companyName": "Digital Archive Systems",
+    "id": 620,
+    "description": "Organize your digital life with Quantum File Manager. Efficiently browse, categorize, and manage all your files, documents, photos, and videos on your device and external storage. Enjoy **lightning-fast search**, secure file encryption, and easy sharing options. Features include **storage analysis** to identify large or unnecessary files, and seamless integration with popular cloud services. Keep your storage optimized and clutter-free with this powerful and user-friendly file management solution.",
+    "size": 28,
+    "reviews": 95000,
+    "ratingAvg": 4.9,
+    "downloads": 6.9,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 6000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 100000 }
     ]
   }
 ]

@@ -4,11 +4,17 @@ import Footer from "../components/Footer";
 import app from "../assets/app.png";
 import google from "../assets/google.png";
 import hero from "../assets/hero.png";
-import { useLoaderData } from "react-router";
+import { Link } from "react-router";
+import AppCard from "../components/AppCard";
+import useApps from "../Hook/useApps";
 
 const Home = () => {
-    const apps= useLoaderData()
-    console.log(apps)
+  
+  // --------------
+  const {apps, loading, error} = useApps();
+
+  console.log(apps);
+  const featuredApps = apps.slice(0, 8);
   return (
     <div>
       <div className="card max-w-[1200px] mx-auto  ">
@@ -28,12 +34,14 @@ const Home = () => {
           </p>
           <div className="card-actions justify-end">
             <a
+              target="_blank"
               className="btn lg:text-[20px] font-semibold"
               href="https://play.google.com/store/games?hl=en"
             >
               <img src={google} alt="" /> Google Play
             </a>
             <a
+              target="_blank"
               className="btn text-[20px] font-semibold"
               href="https://www.apple.com/app-store/"
             >
@@ -45,7 +53,7 @@ const Home = () => {
       <div className="flex justify-center items-center ">
         <img src={hero} alt="" />
       </div>
-      {/* -------- */}
+      {/* ---hero section----- */}
       <div className="text-white  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)] text-center  py-[80px]">
         <h2 className="text-[48px] font-bold mb-6">
           Trusted by Millions, Built for You
@@ -69,9 +77,33 @@ const Home = () => {
         </div>
       </div>
 
+      {/* data loading */}
 
-
-
+      <div className="bg-[#f5f5f5]">
+        <div className="max-w-[1200px] mx-auto py-[50px] ">
+          <div className="text-center">
+            <h1 className="text-[48px] font-bold text-[#001931]">
+              Trending Apps
+            </h1>
+            <p className="text-[20px] font-normal  text-[#627382]">
+              Explore All Trending Apps on the Market developed by us
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-[50px]  mb-10 ">
+            {featuredApps.map((app) => (
+              <AppCard key={app.id} app={app}></AppCard>
+            ))}
+          </div>
+          <div className="text-center">
+            <Link
+              to="/apps"
+              className="text-[16px] font-semibold  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)] text-white px-8 py-2 rounded-[5px] mt-10 text-center"
+            >
+              Show All
+            </Link>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };

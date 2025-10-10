@@ -1,3 +1,16 @@
 @import "tailwindcss";
 
 @plugin "daisyui";
+
+
+.active-link {
+      text-decoration: underline;
+      font-weight: bold;
+      color: #632EE3;
+    }
+
+
+ .inactive-link {
+      text-decoration: none; 
+      color: black;
+    }

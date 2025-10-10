@@ -31,13 +31,13 @@ const Navbar = () => {
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow font-medium text-[16px]"
             >
               <li>
-                <NavLink to="/"> Home</NavLink>
+                <NavLink to="/"className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')} > Home</NavLink>
               </li>
               <li>
-                <NavLink to="/apps"> Apps</NavLink>
+                <NavLink to="/apps" className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')}> Apps</NavLink>
               </li>
               <li>
-                <NavLink to="/installation"> Installation</NavLink>
+                <NavLink to="/installation" className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')}> Installation</NavLink>
               </li>
             </ul>
           </div>
@@ -51,22 +51,22 @@ const Navbar = () => {
           </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1 font-medium text-[16px] hover:text-[#632EE3]">
+          <ul className="menu menu-horizontal px-1 font-medium text-[16px] hover:text-[]">
             <li>
-              <NavLink to="/"> Home</NavLink>
+              <NavLink to="/" className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')}> Home</NavLink>
             </li>
             <li>
-              <NavLink to="/apps"> Apps</NavLink>
+              <NavLink to="/apps" className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')}> Apps</NavLink>
             </li>
             <li>
-              <NavLink to="/installation"> Installation</NavLink>
+              <NavLink to="/installation" className={({ isActive }) => (isActive ? 'active-link' : 'inactive-link')}> Installation</NavLink>
             </li>
           </ul>
         </div>
         <div className="navbar-end">
-          <a
+          <a target="_blank"
             className="btn text-white  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)]"
-            href="https://github.com/mahmudanasrin078/Assignment-8-Hero-Apps"
+            href="https://github.com/mahmudanasrin078"
           >
             <img className="" src={giticon} alt="" /> Contribute
           </a>
