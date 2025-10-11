@@ -6,7 +6,7 @@ import { CiSearch } from "react-icons/ci";
 import LoadingSpinner from "../components/LoadingSpinner";
 
 const Apps = () => {
-  const { apps, loading, error, setLoading } = useApps();
+  const { apps, loading, setLoading } = useApps();
 
   const [search, setSearch] = useState("");
   const term = search.trim().toLocaleLowerCase();

@@ -11,7 +11,7 @@ import LoadingSpinner from "../components/LoadingSpinner";
 
 const Home = () => {
   // --------------
-  const { apps, loading, error } = useApps();
+  const { apps, loading} = useApps();
 
   console.log(loading);
   const featuredApps = apps.slice(0, 8);
