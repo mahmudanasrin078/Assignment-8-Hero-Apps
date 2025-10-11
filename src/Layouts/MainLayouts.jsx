@@ -5,6 +5,10 @@ import Footer from "../components/Footer";
 import { Toaster } from "react-hot-toast";
 
 const MainLayouts = () => {
+  // const navigation=useNavigation()
+  // console.log(navigation)
+  // if(navigation.state==="loading")return <h1>Loading.........</h1>
+
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar></Navbar>

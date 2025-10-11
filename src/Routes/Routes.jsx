@@ -5,15 +5,15 @@ import Installation from "../Pages/Installation";
 import MainLayouts from "../Layouts/MainLayouts";
 import ErrorPage from "../Pages/ErrorPage";
 import AppDetails from "../Pages/AppDetails";
-
+import LoadingSpinner from "../components/LoadingSpinner";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayouts />,
     errorElement: <ErrorPage />,
-   
-    hydrateFallbackElement: <p>Loading.....</p>,
+
+    hydrateFallbackElement: <LoadingSpinner />,
 
     children: [
       {
@@ -39,5 +39,4 @@ export const router = createBrowserRouter([
     path: "*",
     element: <ErrorPage />,
   },
-  
 ]);

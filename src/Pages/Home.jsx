@@ -7,13 +7,13 @@ import hero from "../assets/hero.png";
 import { Link } from "react-router";
 import AppCard from "../components/AppCard";
 import useApps from "../Hook/useApps";
+import LoadingSpinner from "../components/LoadingSpinner";
 
 const Home = () => {
-  
   // --------------
-  const {apps, loading, error} = useApps();
+  const { apps, loading, error } = useApps();
 
-  console.log(apps);
+  console.log(loading);
   const featuredApps = apps.slice(0, 8);
   return (
     <div>
@@ -89,11 +89,15 @@ const Home = () => {
               Explore All Trending Apps on the Market developed by us
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-[50px]  mb-10 ">
-            {featuredApps.map((app) => (
-              <AppCard key={app.id} app={app}></AppCard>
-            ))}
-          </div>
+          {loading ? (
+            <LoadingSpinner />
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-[50px]  mb-10 ">
+              {featuredApps.map((app) => (
+                <AppCard key={app.id} app={app}></AppCard>
+              ))}
+            </div>
+          )}
           <div className="text-center">
             <Link
               to="/apps"

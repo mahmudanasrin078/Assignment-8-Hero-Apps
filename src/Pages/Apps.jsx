@@ -3,16 +3,17 @@ import useApps from "../Hook/useApps";
 import { Link } from "react-router";
 import AppCard from "../components/AppCard";
 import { CiSearch } from "react-icons/ci";
+import LoadingSpinner from "../components/LoadingSpinner";
 
 const Apps = () => {
-  const { apps, loading, error } = useApps();
+  const { apps, loading, error, setLoading } = useApps();
 
   const [search, setSearch] = useState("");
   const term = search.trim().toLocaleLowerCase();
   const searchedApps = term
     ? apps.filter((app) => app.title.toLocaleLowerCase().includes(term))
     : apps;
-
+  console.log(loading);
   //console.log(searchedApps);
 
   return (
@@ -36,20 +37,33 @@ const Apps = () => {
               <span>({searchedApps.length})</span> Apps Found
             </h1>
 
-            <label className="input"><CiSearch />
+            <label className="input">
+              <CiSearch />
               <input
                 value={search}
-                onChange={(e) => setSearch(e.target.value)}
+                onChange={(e) => {
+                  setLoading(true);
+                  const value = e.target.value;
+
+                  setTimeout(() => {
+                    setLoading(false);
+                    setSearch(value);
+                  }, 500);
+                }}
                 type="search"
-                placeholder=" Search Apps "
+                placeholder="Search Apps"
               />
             </label>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-[4px]  mb-10 ">
-            {searchedApps.map((app) => (
-              <AppCard key={app.id} app={app}></AppCard>
-            ))}
-          </div>
+          {loading ? (
+            <LoadingSpinner />
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-[4px]  mb-10 ">
+              {searchedApps.map((app) => (
+                <AppCard key={app.id} app={app}></AppCard>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </div>
