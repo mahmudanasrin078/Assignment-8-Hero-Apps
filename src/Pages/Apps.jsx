@@ -4,7 +4,7 @@ import { Link } from "react-router";
 import AppCard from "../components/AppCard";
 import { CiSearch } from "react-icons/ci";
 import LoadingSpinner from "../components/LoadingSpinner";
-import toast from "react-hot-toast";
+
 
 const Apps = () => {
   const { apps, loading, setLoading } = useApps();
@@ -45,7 +45,6 @@ const Apps = () => {
                 onChange={(e) => {
                   setLoading(true);
                   const value = e.target.value;
-                  toast.success(`Search Now`);
 
                   setTimeout(() => {
                     setLoading(false);
