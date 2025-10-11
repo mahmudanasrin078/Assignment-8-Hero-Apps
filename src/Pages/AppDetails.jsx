@@ -47,7 +47,7 @@ const AppDetails = () => {
   if (loading) return <p className="p-10">Loading app details...</p>;
   if (!app) {
     return (
-      <div className="min-h-[80vh] flex flex-col items-center justify-center text-center px-4">
+      <div className="min-h-[80vh] flex flex-col items-center justify-center text-center pb-9 px-4">
         <img
           className="w-[250px] lg:w-[400px] mx-auto mb-6"
           src={appError}
@@ -63,7 +63,7 @@ const AppDetails = () => {
           </p>
           <Link
             to="/apps"
-            className="btn pb-10 text-[16px] font-semibold   text-white  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)]"
+            className="btn  text-[16px] font-semibold   text-white  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)]"
           >
             Go Back!
           </Link>
@@ -137,7 +137,9 @@ const AppDetails = () => {
                 <FiDownload />
               </span>
               <p className="text-[#001931] font-normal">Downloads</p>
-              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{downloads}M</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">
+                {downloads}M
+              </h3>
             </div>
 
             <div>
@@ -146,13 +148,17 @@ const AppDetails = () => {
                 <FaStar />
               </span>
               <p>Average Rating</p>
-              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{ratingAvg}</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">
+                {ratingAvg}
+              </h3>
             </div>
 
             <div>
               <img src={like} alt="" />
               <p>Total Reviews</p>
-              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{reviews}K</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">
+                {reviews}K
+              </h3>
             </div>
           </div>
 
