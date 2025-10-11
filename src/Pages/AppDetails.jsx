@@ -111,17 +111,17 @@ const AppDetails = () => {
   // };
 
   return (
-    <div className="bg-[#f5f5f5]">
+    <div className="bg-[#f5f5f5] ">
       <div className="card flex-column lg:card-side max-w-[1200px] mx-auto p-10 bg-[#f5f5f5] ">
         <figure className="grid grid-cols-1 overflow-hidden h-84 ">
           <img className="w-full object-cover" src={image} alt="Movie" />
         </figure>
         <div className="card-body grid-cols-1 pr-3">
           <div>
-            <h2 className="card-title font-bold text-[32px] text-[#001931]">
+            <h2 className="card-title text-[25px] font-bold md:text-[32px] text-[#001931]">
               {title}
             </h2>
-            <h3 className="text-[20px] text-[#627382]">
+            <h3 className=" text-[16px] md:text-[20px] text-[#627382]">
               Developed by{" "}
               <span className="text-[#632EE3] font-semibold  ">
                 {" "}
@@ -131,13 +131,13 @@ const AppDetails = () => {
           </div>
           <div className="divider"></div>
           <div className="grid grid-cols-3">
-            <div>
+            <div className="">
               <span className="text-[#00827A] text-[40px] font-extrabold">
                 {" "}
                 <FiDownload />
               </span>
               <p className="text-[#001931] font-normal">Downloads</p>
-              <h3 className="text-[40px] font-extrabold">{downloads}M</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{downloads}M</h3>
             </div>
 
             <div>
@@ -146,13 +146,13 @@ const AppDetails = () => {
                 <FaStar />
               </span>
               <p>Average Rating</p>
-              <h3 className="text-[40px] font-extrabold">{ratingAvg}</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{ratingAvg}</h3>
             </div>
 
             <div>
               <img src={like} alt="" />
               <p>Total Reviews</p>
-              <h3 className="text-[40px] font-extrabold">{reviews}K</h3>
+              <h3 className="text-[30px] md:text-[40px] md:font-extrabold">{reviews}K</h3>
             </div>
           </div>
 

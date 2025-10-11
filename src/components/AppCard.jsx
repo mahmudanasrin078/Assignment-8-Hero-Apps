@@ -5,7 +5,7 @@ import { useNavigate } from "react-router";
 
 const AppCard = ({ app }) => {
   // console.log(app)
-  const { image, title, ratingAvg, downloads,companyName, id} = app;
+  const { image, title, ratingAvg, downloads, id} = app;
 //-----------------------
  const navigate = useNavigate()
 
@@ -15,15 +15,14 @@ const handleAppDetail=()=>{
 }
 
   return (
-    <div>
-     
-      <div onClick={handleAppDetail} className="card bg-base-100 p-2 shadow-sm h-[400px] hover:scale-105 transition ease-in-out">
+    <div className="">
+     <div onClick={handleAppDetail} className="card bg-base-100 p-2 shadow-sm h-[400px] hover:scale-105 transition ease-in-out">
         <figure className="h-[200px] overflow-hidden  rounded-[20px] ">
-          <img className="w-full object-cover " src={image} alt="App" />
+          <img className="w-full  object-cover " src={image} alt="App" />
         </figure>
         <div className="card-body">
           <h2 className="text-[20px] font-medium">
-            {title}:{companyName}
+            {title}
           </h2>
 
           <div className="card-actions justify-between mt-3">
@@ -38,6 +37,7 @@ const handleAppDetail=()=>{
           </div>
         </div>
       </div>
+      
     </div>
   );
 };

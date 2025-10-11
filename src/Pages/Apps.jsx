@@ -4,6 +4,7 @@ import { Link } from "react-router";
 import AppCard from "../components/AppCard";
 import { CiSearch } from "react-icons/ci";
 import LoadingSpinner from "../components/LoadingSpinner";
+import toast from "react-hot-toast";
 
 const Apps = () => {
   const { apps, loading, setLoading } = useApps();
@@ -22,17 +23,17 @@ const Apps = () => {
 
       <div className="bg-[#f5f5f5]">
         <div className="max-w-[1200px] mx-auto py-[50px] ">
-          <div className="text-center ">
-            <h1 className="text-[48px] font-bold text-[#001931]">
+          <div className="text-center  ">
+            <h1 className="md:text-[48px] font-bold text-[#001931] text-[25px]">
               Our All Applications
             </h1>
-            <p className="text-[20px] font-normal  text-[#627382] mb-5">
+            <p className="text-[16px] font-normal md:text-[20px] text-[#627382] mb-5 p-2">
               Explore All Apps on the Market developed by us. We code for
               Millions
             </p>
           </div>
 
-          <div className="flex justify-between py-5 items-center">
+          <div className="md:flex justify-between py-5 pl-3 items-center">
             <h1 className="font-semibold text-[24px] text-[#001931]">
               <span>({searchedApps.length})</span> Apps Found
             </h1>
@@ -44,6 +45,7 @@ const Apps = () => {
                 onChange={(e) => {
                   setLoading(true);
                   const value = e.target.value;
+                  toast.success(`Search Now`);
 
                   setTimeout(() => {
                     setLoading(false);

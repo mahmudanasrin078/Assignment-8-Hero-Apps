@@ -11,7 +11,7 @@ import LoadingSpinner from "../components/LoadingSpinner";
 
 const Home = () => {
   // --------------
-  const { apps, loading} = useApps();
+  const { apps, loading } = useApps();
 
   console.log(loading);
   const featuredApps = apps.slice(0, 8);
@@ -32,7 +32,7 @@ const Home = () => {
             simpler, smarter, and more exciting.Our goal is to turn your ideas
             into digital experiences that truly make an impact.
           </p>
-          <div className="card-actions justify-end">
+          <div className="card-actions justify-end pb-9">
             <a
               target="_blank"
               className="btn lg:text-[20px] font-semibold"
@@ -50,8 +50,8 @@ const Home = () => {
           </div>
         </div>
       </div>
-      <div className="flex justify-center items-center ">
-        <img src={hero} alt="" />
+      <div className="flex justify-center items-center overflow-hidden px-3 max-w-[1200px] mx-auto">
+        <img className="w-full object-cover" src={hero} alt="" />
       </div>
       {/* ---hero section----- */}
       <div className="text-white  bg-[linear-gradient(to_right,_#632EE3,_#9F62F2)] text-center  py-[80px]">
