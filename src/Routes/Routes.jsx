@@ -6,11 +6,13 @@ import MainLayouts from "../Layouts/MainLayouts";
 import ErrorPage from "../Pages/ErrorPage";
 import AppDetails from "../Pages/AppDetails";
 
+
 export const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayouts />,
     errorElement: <ErrorPage />,
+   
     hydrateFallbackElement: <p>Loading.....</p>,
 
     children: [
@@ -37,4 +39,5 @@ export const router = createBrowserRouter([
     path: "*",
     element: <ErrorPage />,
   },
+  
 ]);
